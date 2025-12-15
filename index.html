@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Intro component with sign up form</title>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+<body class="font-Poppins bg-[url(../assets/images/bg-intro-mobile.png)]
+  bg-Red-400 text-white flex justify-center bg-no-repeat bg-center
+   xl:bg-[url(../assets/images/bg-intro-desktop.png)] ">
+
+<section class="w-81.75  mt-24 
+ xl:flex xl:w-275  ">
+   <!-- primera parte-->
+ <div class="xl:flex-1 xl:flex-col xl:place-content-center">
+  <h1 class="text-[1.75rem] text-center font-bold  mb-6 leading-9
+   xl:text-[3.125rem] xl:leading-14 xl:text-left">
+    Learn to code by watching others </h1>
+  <p class="text-center mb-16
+   xl:text-left "> 
+   See how experienced developers solve problems in real-time.
+   Watching scripted tutorials is great, 
+   but understanding how developers think is invaluable.
+  </p> 
+ </div> 
+   <!--segunda parte-->
+ <div class="xl:flex-1">
+  <div class="bg-Purple-700 p-5.5 rounded-xl 
+   shadow-Gray-900/25 shadow-[0px_7px_0px] text-center mb-6">
+   <p class="mx-10 text-Purple-350"> 
+    <span class="text-white font-semibold">Try it free 7 days</span>
+       then $20/mo. thereafter </p> 
+  </div>
+  
+  <form id="form" class="text-Gray-900 bg-white rounded-lg
+   p-6 flex flex-col gap-4 mb-17 shadow-Gray-900/25 shadow-[0px_7px_0px]" action="">
+   
+   <div class="relative ">
+    <input class="input border border-Gray-900/50" type="text" placeholder=" First Name">
+     <img id="name-icon-error" class="absolute top-4 right-6 hidden " src="./assets/images/icon-error.svg" alt="icon error">
+     <p id="name-msg-error" class="text-red-600 text-[.625rem] text-right mt-2 hidden">First name cannot be empty</p>
+   </div>
+
+   <div class="relative ">
+    <input class="input border border-Gray-900/50" type="text" placeholder="Last Name"> 
+     <img id="Last-name-icon-error" class="absolute top-4 right-6 hidden" src="./assets/images/icon-error.svg" alt="icon error">
+     <p id="Last-name-msg-error" class="text-red-600 text-[.625rem] text-right mt-2 hidden">Last name cannot be empty</p>
+   </div>
+
+   <div class="relative ">
+   <input class="input border border-Gray-900/50" type="text" placeholder="Email Address">
+    <img id="email-icon-error" class="absolute top-4 right-6 hidden" src="./assets/images/icon-error.svg" alt="icon error">
+    <p id="email-msg-error" class="text-red-600 text-[.625rem] text-right mt-2 hidden">looks like this is not a valid email </p>
+   </div>
+
+   <div class="relative ">
+   <input class="input border border-Gray-900/50" type="password" placeholder="Password">
+    <img id="password-icon-error" class="absolute top-4 right-6 hidden" src="./assets/images/icon-error.svg" alt="icon error">
+    <p id="password-msg-error" class="text-red-600 text-[.625rem] text-right mt-2 hidden">password cannot be empty</p>
+   </div>
+
+   <input class="bg-Green-400 text-white p-4
+      rounded-[5px] uppercase "
+    type="submit" value="Claim your free trial">
+   
+   <p class="text-Purple-350 text-[.6875rem] text-center
+    mx-4"> By clicking the button, you are agreeing to our 
+    <span class="text-Red-400 font-semibold">Terms and Services</span>
+  </p>
+
+  </form>
+  
+ </div> 
+</section>
+<script src="./main.js"></script>   
+</body>
+</html>

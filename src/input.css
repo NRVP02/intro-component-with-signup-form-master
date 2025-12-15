@@ -1,0 +1,28 @@
+ @import "tailwindcss";
+
+ 
+ @theme{
+--color-Red-400: hsl(0, 100%, 74%); 
+--color-Green-400: hsl(154, 59%, 51%);
+--color-Purple-700: hsl(248, 32%, 49%);
+--color-Gray-900: hsl(249, 10%, 26%); 
+--color-Purple-350: hsl(246, 25%, 77%);
+--font-Poppins: "Poppins";
+ }
+ 
+ @font-face{
+    font-family:"Poppins";
+    font-style:normal;
+    font-weight:400 500 600 700;
+    font-display: swap;
+    src:url("../assets/fonts/Poppins/Poppins-Regular.ttf"), 
+    format(".ttf");
+    
+ }
+
+ @layer componets{
+    .input{
+      @apply  rounded-[5px]
+       font-bold p-4 w-full outline-none text-[.875rem];
+    }
+ }
